@@ -1,5 +1,6 @@
 <resources>
     <string name="action_open_settings">打开设置</string>
+    <string name="action_app_settings">应用设置</string>
     <string name="action_not_now">暂不</string>
     <string name="action_ok">确定</string>
     <string name="action_cancel">取消</string>
@@ -26,7 +27,7 @@
     <string name="usage_access_message">下一页（“使用情况访问”）只会列出申请过该权限的应用，其他应用可以忽略。\n\n在列表中找到“%1$s”，点进去，然后开启“允许使用情况访问”。\n\n只有 %1$s 需要开启此开关，你想限制的应用不需要任何设置——这能让 %1$s 读取它们的每日使用时长。</string>
 
     <string name="battery_title">移除电池限制</string>
-    <string name="battery_message">监控必须在后台持续运行才能执行限额——如果受电池限制，Android 可能会终止它，限额就会失效。\n\n在下一页，允许 %1$s 忽略电池优化。\n\n只有 %1$s 需要这样设置，其他应用不受影响。</string>
+    <string name="battery_message">监控必须在后台持续运行才能执行限额——如果受电池限制，Android 可能会终止它，限额就会失效。\n\n在下一页，允许 %1$s 忽略电池优化。\n\n如果你的手机有自己的省电策略或后台/自启动管理，还请将 %1$s 设为“无限制”并允许其在后台运行（设置 -> 应用 -> %1$s -> 电池；不同厂商的措辞可能不同）。\n\n只有 %1$s 需要这样设置，其他应用不受影响。</string>
     <string name="battery_message_xiaomi">监控必须在后台持续运行才能执行限额——如果受电池限制，Android 可能会终止它，限额就会失效。\n\n在小米/Redmi/POCO 上，下一页是“省电策略”——请选择“无限制”。\n另外请在最近任务中锁定 %1$s（长按卡片 -> 锁定），这样清理最近任务时不会终止监控。\n\n只有 %1$s 需要这样设置，其他应用不受影响。</string>
 
     <string name="bg_window_title">允许后台弹出界面</string>

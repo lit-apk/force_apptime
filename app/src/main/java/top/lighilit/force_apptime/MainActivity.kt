@@ -167,7 +167,7 @@ class MainActivity : android.app.Activity() {
     }
 
     private fun showBatteryHint() {
-        AlertDialog.Builder(this)
+        val builder = AlertDialog.Builder(this)
             .setTitle(R.string.battery_title)
             .setMessage(
                 getString(
@@ -180,7 +180,12 @@ class MainActivity : android.app.Activity() {
                 BackgroundAccess.request(this)
             }
             .setNegativeButton(R.string.action_not_now, null)
-            .show()
+        if (!BackgroundAccess.isXiaomi()) {
+            builder.setNeutralButton(R.string.action_app_settings) { _, _ ->
+                BackgroundAccess.openAppSettings(this)
+            }
+        }
+        builder.show()
     }
 
     private fun showBgWindowHint() {

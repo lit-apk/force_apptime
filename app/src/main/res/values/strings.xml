@@ -2,6 +2,7 @@
     <string name="app_name" tools:ignore="MissingTranslation">Force AppTime</string>
 
     <string name="action_open_settings">Open Settings</string>
+    <string name="action_app_settings">App settings</string>
     <string name="action_not_now">Not now</string>
     <string name="action_ok">OK</string>
     <string name="action_cancel">Cancel</string>
@@ -28,7 +29,7 @@
     <string name="usage_access_message">The next page (\"Usage access\") only lists apps that requested it - ignore the others.\n\nFind \"%1$s\" in the list, tap it, then turn ON \"Permit usage access\".\n\nOnly %1$s needs this toggle. The apps you want to limit need nothing - this lets %1$s read their daily usage time.</string>
 
     <string name="battery_title">Remove Battery Restrictions</string>
-    <string name="battery_message">The monitor must keep running in the background to enforce limits - with battery restrictions Android may kill it and limits stop working.\n\nOn the next page, allow %1$s to ignore battery optimizations.\n\nOnly %1$s needs this; other apps are unaffected.</string>
+    <string name="battery_message">The monitor must keep running in the background to enforce limits - with battery restrictions Android may kill it and limits stop working.\n\nOn the next page, allow %1$s to ignore battery optimizations.\n\nIf your phone has its own battery saver or background/autostart manager, also set %1$s to \"Unrestricted\" and allow it to run in the background (Settings -> Apps -> %1$s -> Battery; wording varies by manufacturer).\n\nOnly %1$s needs this; other apps are unaffected.</string>
     <string name="battery_message_xiaomi">The monitor must keep running in the background to enforce limits - with battery restrictions Android may kill it and limits stop working.\n\nOn Xiaomi/Redmi/POCO the next page is \"Battery saver\" - choose \"No restrictions\".\nAlso lock %1$s in Recents (long-press its card -> Lock) so clearing Recents does not kill the monitor.\n\nOnly %1$s needs this; other apps are unaffected.</string>
 
     <string name="bg_window_title">Allow Opening New Windows in Background</string>
